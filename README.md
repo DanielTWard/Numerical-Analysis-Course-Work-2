@@ -1,1 +1,1 @@
-# Numerical-Analysis-Course-Work-2
+Run shallowWater.py to reproduce all plots
